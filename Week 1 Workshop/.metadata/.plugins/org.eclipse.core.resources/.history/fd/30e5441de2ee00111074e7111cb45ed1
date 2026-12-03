@@ -1,0 +1,15 @@
+package week1;
+
+public class number11 {
+
+	public static void main(String[] args) {
+		
+	}
+}
+
+public class Book {
+	String title;
+	String author;
+	int year;
+	
+}

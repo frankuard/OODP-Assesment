@@ -1,0 +1,12 @@
+package week1;
+
+public class Rectangle {
+
+	double width;
+	double height;
+	
+	
+	public Rectangle() {
+		
+	}
+}

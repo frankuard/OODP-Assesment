@@ -1,0 +1,12 @@
+package week1;
+
+public class number3 {
+
+	public static void main(String[] args ) {
+		
+		int Number1 = 12;
+		double Number2 = 13;
+		char Word3 = 'A';
+		
+	}
+}

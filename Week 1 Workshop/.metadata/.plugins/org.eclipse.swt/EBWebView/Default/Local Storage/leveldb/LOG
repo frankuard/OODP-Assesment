@@ -1,2 +1,3 @@
-2026/12/03-07:23:30.736 1628 Creating DB C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb since it was missing.
-2026/12/03-07:23:30.760 1628 Reusing MANIFEST C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/03-12:20:53.835 233c Reusing MANIFEST C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/03-12:20:53.836 233c Recovering log #3
+2026/12/03-12:20:53.840 233c Reusing old log C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/000003.log 

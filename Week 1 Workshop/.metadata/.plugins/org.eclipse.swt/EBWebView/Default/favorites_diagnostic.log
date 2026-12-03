@@ -1,9 +1,59 @@
-2026-12-03 01:38:30.676: [INFO] CurrentProfilePath: C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-12-03 01:38:30.676: [INFO] Profiles total count: 1
-2026-12-03 01:38:30.676: [INFO] Profile: name=Profile 1 path=C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
-2026-12-03 01:38:30.676: [INFO] LastUsedProfileDir: C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-12-03 01:38:30.676: [INFO] OnDoneLoading sync enabled: 0
-2026-12-03 01:38:30.676: [INFO] BookmarkModelLoaded, ids_reassigned: 0
-2026-12-03 01:38:30.676: [INFO] BookmarksLoadDropped droppedNodes=0
-2026-12-03 01:38:30.676: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
-2026-12-03 01:38:52.357: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 01:43:27.872: [INFO] CurrentProfilePath: C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-03 01:43:27.872: [INFO] Profiles total count: 1
+2026-12-03 01:43:27.872: [INFO] Profile: name=Profile 1 path=C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-03 01:43:27.872: [INFO] LastUsedProfileDir: C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-03 01:43:27.872: [INFO] OnDoneLoading sync enabled: 0
+2026-12-03 01:43:27.872: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-03 01:43:27.872: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-03 01:43:27.872: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 01:43:30.625: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 01:45:35.684: [INFO] CurrentProfilePath: C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-03 01:45:35.684: [INFO] Profiles total count: 1
+2026-12-03 01:45:35.684: [INFO] Profile: name=Profile 1 path=C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-03T01:43:30.036Z
+2026-12-03 01:45:35.684: [INFO] LastUsedProfileDir: C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-03 01:45:35.684: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-03T01:43:30.036Z
+2026-12-03 01:45:35.684: [INFO] OnDoneLoading sync enabled: 0
+2026-12-03 01:45:35.684: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-03 01:45:35.684: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-03 01:45:35.684: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 01:45:35.827: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 01:46:38.206: [INFO] CurrentProfilePath: C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-03 01:46:38.206: [INFO] Profiles total count: 1
+2026-12-03 01:46:38.206: [INFO] Profile: name=Profile 1 path=C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-03T01:43:30.036Z
+2026-12-03 01:46:38.206: [INFO] LastUsedProfileDir: C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-03 01:46:38.206: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-03T01:43:30.036Z
+2026-12-03 01:46:38.206: [INFO] OnDoneLoading sync enabled: 0
+2026-12-03 01:46:38.206: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-03 01:46:38.206: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-03 01:46:38.206: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 01:46:57.262: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 01:50:36.706: [INFO] CurrentProfilePath: C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-03 01:50:36.706: [INFO] Profiles total count: 1
+2026-12-03 01:50:36.706: [INFO] Profile: name=Profile 1 path=C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-03T01:43:30.036Z
+2026-12-03 01:50:36.706: [INFO] LastUsedProfileDir: C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-03 01:50:36.706: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-03T01:43:30.036Z
+2026-12-03 01:50:36.706: [INFO] OnDoneLoading sync enabled: 0
+2026-12-03 01:50:36.706: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-03 01:50:36.706: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-03 01:50:36.706: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 02:51:56.201: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 06:27:58.859: [INFO] CurrentProfilePath: C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-03 06:27:58.859: [INFO] Profiles total count: 1
+2026-12-03 06:27:58.859: [INFO] Profile: name=Profile 1 path=C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-03T01:43:30.036Z
+2026-12-03 06:27:58.859: [INFO] LastUsedProfileDir: C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-03 06:27:58.859: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-03T01:43:30.036Z
+2026-12-03 06:27:58.859: [INFO] OnDoneLoading sync enabled: 0
+2026-12-03 06:27:58.859: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-03 06:27:58.859: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-03 06:27:58.859: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 06:27:58.963: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 06:35:53.770: [INFO] CurrentProfilePath: C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-03 06:35:53.770: [INFO] Profiles total count: 1
+2026-12-03 06:35:53.770: [INFO] Profile: name=Profile 1 path=C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-03T01:43:30.036Z
+2026-12-03 06:35:53.770: [INFO] LastUsedProfileDir: C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-03 06:35:53.770: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\HP\Downloads\OODP\Week 1 Workshop\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-03T01:43:30.036Z
+2026-12-03 06:35:53.770: [INFO] OnDoneLoading sync enabled: 0
+2026-12-03 06:35:53.770: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-03 06:35:53.770: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-03 06:35:53.770: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 06:40:40.436: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
