@@ -15,6 +15,7 @@ class Person{
 	
 	String name;
 	
+	
 	Person(String name){
 		this.name = name;
 	}
@@ -44,4 +45,6 @@ class Manager extends Employee{
 		System.out.println(name+ " manages the IT Department at BIC");
 	}
 }
+
+
 
